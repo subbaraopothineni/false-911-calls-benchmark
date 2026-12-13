@@ -1,0 +1,242 @@
+{
+ "n_records": 192,
+ "n_windows": 243102,
+ "af_windows": 65980,
+ "window_auc": 0.9903104074472684,
+ "window_sens": 0.976038193391937,
+ "window_spec": 0.9757229480245254,
+ "rules": {
+  "1": {
+   "per_db": {
+    "ltafdb": {
+     "hours": 1897.9666666666672,
+     "false": 518,
+     "true": 476,
+     "records": 84,
+     "records_with_false": 30,
+     "false_per_1000_user_years": 2390811.219023867,
+     "false_per_user_year_ci": [
+      2189.3302261815597,
+      2605.8482382630646
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 4587772.879748502
+    },
+    "afdb": {
+     "hours": 246.41666666666666,
+     "false": 58,
+     "true": 136,
+     "records": 25,
+     "records_with_false": 10,
+     "false_per_1000_user_years": 2061873.5204599258,
+     "false_per_user_year_ci": [
+      1565.6670092079316,
+      2665.4496574779487
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 6896611.43050389
+    },
+    "nsr2db": {
+     "hours": 1270.9333333333338,
+     "false": 188,
+     "true": 0,
+     "records": 54,
+     "records_with_false": 13,
+     "false_per_1000_user_years": 1295803.6088963484,
+     "false_per_user_year_ci": [
+      1117.1870481994338,
+      1494.8565972164947
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 1295803.6088963484
+    },
+    "chf2db": {
+     "hours": 636.3833333333333,
+     "false": 95,
+     "true": 0,
+     "records": 29,
+     "records_with_false": 13,
+     "false_per_1000_user_years": 1307702.3806405992,
+     "false_per_user_year_ci": [
+      1058.009317290059,
+      1598.5983473415074
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 1307702.3806405992
+    }
+   },
+   "af_episodes_30min": 109,
+   "detected": 109
+  },
+  "5": {
+   "per_db": {
+    "ltafdb": {
+     "hours": 1897.9666666666672,
+     "false": 102,
+     "true": 187,
+     "records": 84,
+     "records_with_false": 11,
+     "false_per_1000_user_years": 470777.4987267074,
+     "false_per_user_year_ci": [
+      383.862788579486,
+      571.4917626263921
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 1333869.579725671
+    },
+    "afdb": {
+     "hours": 246.41666666666666,
+     "false": 9,
+     "true": 79,
+     "records": 25,
+     "records_with_false": 3,
+     "false_per_1000_user_years": 319945.8911058506,
+     "false_per_user_year_ci": [
+      146.2996347637506,
+      607.3569627369574
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 3128359.8241460943
+    },
+    "nsr2db": {
+     "hours": 1270.9333333333338,
+     "false": 37,
+     "true": 0,
+     "records": 54,
+     "records_with_false": 4,
+     "false_per_1000_user_years": 255025.17834662177,
+     "false_per_user_year_ci": [
+      179.56126070697286,
+      351.51861493126876
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 255025.17834662177
+    },
+    "chf2db": {
+     "hours": 636.3833333333333,
+     "false": 2,
+     "true": 0,
+     "records": 29,
+     "records_with_false": 2,
+     "false_per_1000_user_years": 27530.576434538933,
+     "false_per_user_year_ci": [
+      3.334080528054579,
+      99.44990802597265
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 27530.576434538933
+    }
+   },
+   "af_episodes_30min": 109,
+   "detected": 109
+  },
+  "15": {
+   "per_db": {
+    "ltafdb": {
+     "hours": 1897.9666666666672,
+     "false": 26,
+     "true": 117,
+     "records": 84,
+     "records_with_false": 7,
+     "false_per_1000_user_years": 120002.10751857248,
+     "false_per_user_year_ci": [
+      78.38936077308553,
+      175.83089146358816
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 660011.5913521487
+    },
+    "afdb": {
+     "hours": 246.41666666666666,
+     "false": 3,
+     "true": 39,
+     "records": 25,
+     "records_with_false": 1,
+     "false_per_1000_user_years": 106648.63036861685,
+     "false_per_user_year_ci": [
+      21.993511518020163,
+      311.67255498522593
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 1493080.8251606359
+    },
+    "nsr2db": {
+     "hours": 1270.9333333333338,
+     "false": 5,
+     "true": 0,
+     "records": 54,
+     "records_with_false": 2,
+     "false_per_1000_user_years": 34462.861938732676,
+     "false_per_user_year_ci": [
+      11.189997464412524,
+      80.42482350099655
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 34462.861938732676
+    },
+    "chf2db": {
+     "hours": 636.3833333333333,
+     "false": 0,
+     "true": 0,
+     "records": 29,
+     "records_with_false": 0,
+     "false_per_1000_user_years": 0.0,
+     "false_per_user_year_ci": [
+      0.0,
+      50.77848888464197
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 0.0
+    }
+   },
+   "af_episodes_30min": 109,
+   "detected": 103
+  },
+  "30": {
+   "per_db": {
+    "ltafdb": {
+     "hours": 1897.9666666666672,
+     "false": 13,
+     "true": 97,
+     "records": 84,
+     "records_with_false": 3,
+     "false_per_1000_user_years": 60001.05375928624,
+     "false_per_user_year_ci": [
+      31.948034117841875,
+      102.60362927505138
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 507701.22411703743
+    },
+    "afdb": {
+     "hours": 246.41666666666666,
+     "false": 0,
+     "true": 26,
+     "records": 25,
+     "records_with_false": 0,
+     "false_per_1000_user_years": 0.0,
+     "false_per_user_year_ci": [
+      0.0,
+      131.1379804587274
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 924288.1298613461
+    },
+    "nsr2db": {
+     "hours": 1270.9333333333338,
+     "false": 1,
+     "true": 0,
+     "records": 54,
+     "records_with_false": 1,
+     "false_per_1000_user_years": 6892.572387746534,
+     "false_per_user_year_ci": [
+      0.17450482423078514,
+      38.40295539075592
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 6892.572387746534
+    },
+    "chf2db": {
+     "hours": 636.3833333333333,
+     "false": 0,
+     "true": 0,
+     "records": 29,
+     "records_with_false": 0,
+     "false_per_1000_user_years": 0.0,
+     "false_per_user_year_ci": [
+      0.0,
+      50.77848888464197
+     ],
+     "calls_if_routed_to_911_per_1000_user_years": 0.0
+    }
+   },
+   "af_episodes_30min": 109,
+   "detected": 99
+  }
+ }
+}

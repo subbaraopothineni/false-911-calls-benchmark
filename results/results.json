@@ -1,0 +1,2749 @@
+{
+ "folds": [
+  [
+   "003",
+   "001",
+   "015",
+   "014"
+  ],
+  [
+   "012",
+   "005",
+   "013",
+   "009"
+  ],
+  [
+   "004",
+   "008",
+   "007",
+   "002"
+  ],
+  [
+   "011",
+   "006",
+   "010",
+   "016"
+  ]
+ ],
+ "systems": {
+  "a": {
+   "user_years": 0.2562497146118721,
+   "user_days": 93.5952082619863,
+   "detector_alarms": 1,
+   "alarms_reaching_user": 1,
+   "detector_alarms_per_user_day": 0.010684307653879649,
+   "detector_alarms_ci": [
+    0.00027050324962600363,
+    0.05952915212649643
+   ],
+   "reach_per_user_year": 3.902443370579542,
+   "reach_ci_per_user_year": [
+    0.09880131192589783,
+    21.743022814202824
+   ],
+   "false_911_per_1000_user_years": 3902.4433705795423,
+   "false_911_ci": [
+    0.0,
+    12537.948628041924
+   ],
+   "false_911_upper_exact": 21743.02281420282,
+   "sensitivity": 0.0,
+   "sensitivity_ci": [
+    0.0,
+    0.0
+   ],
+   "latency_median": NaN,
+   "latency_iqr": [
+    NaN,
+    NaN
+   ],
+   "latency_median_ci": [
+    NaN,
+    NaN
+   ],
+   "per_person": [
+    {
+     "sid": "003",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01049308726534754,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "001",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017370909436834094,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "015",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.008622463216641299,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "014",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01383970700152207,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "012",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.016335965246067986,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "005",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.0205525431253171,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "013",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.019611491628614915,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "009",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01737994672754947,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "004",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013430809233891425,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "008",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018594019533231865,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "007",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017930048198883816,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "002",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.1,
+      "D": 45,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017252631912734653,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "011",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.1,
+      "D": 30,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018570839675291727,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "006",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.1,
+      "D": 30,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 1,
+     "reach": 1,
+     "reach_night": 0,
+     "years": 0.013334252917300862,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "010",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.1,
+      "D": 30,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017972919837645866,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "016",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.1,
+      "D": 30,
+      "sys": "a"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0,
+      "med": 1000000000.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.014958079654997462,
+     "detected": 0,
+     "n": 100
+    }
+   ]
+  },
+  "b": {
+   "user_years": 0.2562497146118721,
+   "user_days": 93.5952082619863,
+   "detector_alarms": 0,
+   "alarms_reaching_user": 0,
+   "detector_alarms_per_user_day": 0.0,
+   "detector_alarms_ci": [
+    0.0,
+    0.0394131229858289
+   ],
+   "reach_per_user_year": 0.0,
+   "reach_ci_per_user_year": [
+    0.0,
+    14.395643170574008
+   ],
+   "false_911_per_1000_user_years": 0.0,
+   "false_911_ci": [
+    0.0,
+    0.0
+   ],
+   "false_911_upper_exact": 14395.643170574007,
+   "sensitivity": 0.0075,
+   "sensitivity_ci": [
+    0.00375,
+    0.01125
+   ],
+   "latency_median": 217.0,
+   "latency_iqr": [
+    143.25,
+    252.25
+   ],
+   "latency_median_ci": [
+    165.0,
+    277.0
+   ],
+   "per_person": [
+    {
+     "sid": "003",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01049308726534754,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "001",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017370909436834094,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "015",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.008622463216641299,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "014",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01383970700152207,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "012",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.004166666666666667,
+      "med": 227.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.016335965246067986,
+     "detected": 2,
+     "n": 100
+    },
+    {
+     "sid": "005",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.004166666666666667,
+      "med": 227.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.0205525431253171,
+     "detected": 2,
+     "n": 100
+    },
+    {
+     "sid": "013",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.004166666666666667,
+      "med": 227.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.019611491628614915,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "009",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.004166666666666667,
+      "med": 227.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01737994672754947,
+     "detected": 2,
+     "n": 100
+    },
+    {
+     "sid": "004",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013430809233891425,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "008",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018594019533231865,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "007",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017930048198883816,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "002",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017252631912734653,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "011",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018570839675291727,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "006",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013334252917300862,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "010",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017972919837645866,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "016",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.009166666666666667,
+      "med": 216.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.014958079654997462,
+     "detected": 1,
+     "n": 100
+    }
+   ]
+  },
+  "c": {
+   "user_years": 0.2562497146118721,
+   "user_days": 93.5952082619863,
+   "detector_alarms": 4,
+   "alarms_reaching_user": 4,
+   "detector_alarms_per_user_day": 0.042737230615518595,
+   "detector_alarms_ci": [
+    0.011644456953134145,
+    0.10942428427250282
+   ],
+   "reach_per_user_year": 15.609773482318168,
+   "reach_ci_per_user_year": [
+    4.253137902132247,
+    39.96721983053166
+   ],
+   "false_911_per_1000_user_years": 62.43909392927267,
+   "false_911_ci": [
+    0.0,
+    265.2534731672327
+   ],
+   "false_911_upper_exact": 375.9134315771165,
+   "sensitivity": 0.003125,
+   "sensitivity_ci": [
+    0.00125,
+    0.005625
+   ],
+   "latency_median": 247.0,
+   "latency_iqr": [
+    238.0,
+    264.0
+   ],
+   "latency_median_ci": [
+    185.0,
+    276.0
+   ],
+   "per_person": [
+    {
+     "sid": "003",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01049308726534754,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "001",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017370909436834094,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "015",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.008622463216641299,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "014",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01383970700152207,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "012",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 5,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.02,
+      "med": 238.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.016335965246067986,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "005",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 5,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.02,
+      "med": 238.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.0205525431253171,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "013",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 5,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.02,
+      "med": 238.0
+     },
+     "alarms": 4,
+     "reach": 4,
+     "reach_night": 1,
+     "years": 0.019611491628614915,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "009",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 5,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.02,
+      "med": 238.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01737994672754947,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "004",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013430809233891425,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "008",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018594019533231865,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "007",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017930048198883816,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "002",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017252631912734653,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "011",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018570839675291727,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "006",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013334252917300862,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "010",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017972919837645866,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "016",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 40,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "b"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.014958079654997462,
+     "detected": 0,
+     "n": 100
+    }
+   ]
+  },
+  "P1W": {
+   "user_years": 0.2562497146118721,
+   "user_days": 93.5952082619863,
+   "detector_alarms": 6,
+   "alarms_reaching_user": 6,
+   "detector_alarms_per_user_day": 0.0641058459232779,
+   "detector_alarms_ci": [
+    0.023525715625605913,
+    0.13953143825443884
+   ],
+   "reach_per_user_year": 23.414660223477252,
+   "reach_ci_per_user_year": [
+    8.59276763225256,
+    50.96385782243379
+   ],
+   "false_911_per_1000_user_years": 93.65864089390901,
+   "false_911_ci": [
+    0.0,
+    329.56874580524385
+   ],
+   "false_911_upper_exact": 479.34279045860046,
+   "sensitivity": 0.016875,
+   "sensitivity_ci": [
+    0.005625,
+    0.03001562499999977
+   ],
+   "latency_median": 170.0,
+   "latency_iqr": [
+    119.0,
+    224.5
+   ],
+   "latency_median_ci": [
+    148.0,
+    224.5
+   ],
+   "per_person": [
+    {
+     "sid": "003",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01049308726534754,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "001",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017370909436834094,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "015",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.008622463216641299,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "014",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.005833333333333334,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01383970700152207,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "012",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.1,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.0375,
+      "med": 226.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.016335965246067986,
+     "detected": 8,
+     "n": 100
+    },
+    {
+     "sid": "005",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.1,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.0375,
+      "med": 226.0
+     },
+     "alarms": 2,
+     "reach": 2,
+     "reach_night": 0,
+     "years": 0.0205525431253171,
+     "detected": 7,
+     "n": 100
+    },
+    {
+     "sid": "013",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.1,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.0375,
+      "med": 226.0
+     },
+     "alarms": 4,
+     "reach": 4,
+     "reach_night": 1,
+     "years": 0.019611491628614915,
+     "detected": 3,
+     "n": 100
+    },
+    {
+     "sid": "009",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.1,
+      "tm": 1.0,
+      "D": 45,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 21.93345995010096,
+      "sens": 0.0375,
+      "med": 226.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01737994672754947,
+     "detected": 5,
+     "n": 100
+    },
+    {
+     "sid": "004",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013430809233891425,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "008",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018594019533231865,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "007",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017930048198883816,
+     "detected": 1,
+     "n": 100
+    },
+    {
+     "sid": "002",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.0075,
+      "med": 211.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017252631912734653,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "011",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018570839675291727,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "006",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013334252917300862,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "010",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017972919837645866,
+     "detected": 0,
+     "n": 100
+    },
+    {
+     "sid": "016",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.25,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "sys": "P1"
+     },
+     "train": {
+      "rate": 0.0,
+      "sens": 0.008333333333333333,
+      "med": 223.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.014958079654997462,
+     "detected": 0,
+     "n": 100
+    }
+   ]
+  },
+  "P2W": {
+   "user_years": 0.2562497146118721,
+   "user_days": 93.5952082619863,
+   "detector_alarms": 8,
+   "alarms_reaching_user": 8,
+   "detector_alarms_per_user_day": 0.08547446123103719,
+   "detector_alarms_ci": [
+    0.03690180556124982,
+    0.1684187632348646
+   ],
+   "reach_per_user_year": 31.219546964636336,
+   "reach_ci_per_user_year": [
+    13.478384481246499,
+    61.514953271534296
+   ],
+   "false_911_per_1000_user_years": 124.87818785854535,
+   "false_911_ci": [
+    11.349131717555094,
+    382.3340631117556
+   ],
+   "false_911_upper_exact": 578.5815794958891,
+   "sensitivity": 0.8475,
+   "sensitivity_ci": [
+    0.795625,
+    0.894375
+   ],
+   "latency_median": 113.0,
+   "latency_iqr": [
+    88.0,
+    158.0
+   ],
+   "latency_median_ci": [
+    107.0,
+    118.0
+   ],
+   "per_person": [
+    {
+     "sid": "003",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9033333333333333,
+      "med": 112.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01049308726534754,
+     "detected": 79,
+     "n": 100
+    },
+    {
+     "sid": "001",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9033333333333333,
+      "med": 112.0
+     },
+     "alarms": 4,
+     "reach": 4,
+     "reach_night": 0,
+     "years": 0.017370909436834094,
+     "detected": 84,
+     "n": 100
+    },
+    {
+     "sid": "015",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9033333333333333,
+      "med": 112.0
+     },
+     "alarms": 1,
+     "reach": 1,
+     "reach_night": 1,
+     "years": 0.008622463216641299,
+     "detected": 66,
+     "n": 100
+    },
+    {
+     "sid": "014",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9033333333333333,
+      "med": 112.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01383970700152207,
+     "detected": 94,
+     "n": 100
+    },
+    {
+     "sid": "012",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.5,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8458333333333333,
+      "med": 113.0
+     },
+     "alarms": 1,
+     "reach": 1,
+     "reach_night": 1,
+     "years": 0.016335965246067986,
+     "detected": 92,
+     "n": 100
+    },
+    {
+     "sid": "005",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.5,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8458333333333333,
+      "med": 113.0
+     },
+     "alarms": 2,
+     "reach": 2,
+     "reach_night": 0,
+     "years": 0.0205525431253171,
+     "detected": 92,
+     "n": 100
+    },
+    {
+     "sid": "013",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.5,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8458333333333333,
+      "med": 113.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.019611491628614915,
+     "detected": 85,
+     "n": 100
+    },
+    {
+     "sid": "009",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.5,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8458333333333333,
+      "med": 113.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01737994672754947,
+     "detected": 92,
+     "n": 100
+    },
+    {
+     "sid": "004",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013430809233891425,
+     "detected": 72,
+     "n": 100
+    },
+    {
+     "sid": "008",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018594019533231865,
+     "detected": 93,
+     "n": 100
+    },
+    {
+     "sid": "007",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017930048198883816,
+     "detected": 87,
+     "n": 100
+    },
+    {
+     "sid": "002",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017252631912734653,
+     "detected": 95,
+     "n": 100
+    },
+    {
+     "sid": "011",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018570839675291727,
+     "detected": 86,
+     "n": 100
+    },
+    {
+     "sid": "006",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013334252917300862,
+     "detected": 62,
+     "n": 100
+    },
+    {
+     "sid": "010",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017972919837645866,
+     "detected": 96,
+     "n": 100
+    },
+    {
+     "sid": "016",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.014958079654997462,
+     "detected": 81,
+     "n": 100
+    }
+   ]
+  },
+  "P": {
+   "user_years": 0.2562497146118721,
+   "user_days": 93.5952082619863,
+   "detector_alarms": 6,
+   "alarms_reaching_user": 6,
+   "detector_alarms_per_user_day": 0.0641058459232779,
+   "detector_alarms_ci": [
+    0.023525715625605913,
+    0.13953143825443884
+   ],
+   "reach_per_user_year": 23.414660223477252,
+   "reach_ci_per_user_year": [
+    8.59276763225256,
+    50.96385782243379
+   ],
+   "false_911_per_1000_user_years": 93.65864089390901,
+   "false_911_ci": [
+    0.0,
+    323.0720712345322
+   ],
+   "false_911_upper_exact": 479.34279045860046,
+   "sensitivity": 0.856875,
+   "sensitivity_ci": [
+    0.80375,
+    0.905625
+   ],
+   "latency_median": 112.0,
+   "latency_iqr": [
+    88.0,
+    156.5
+   ],
+   "latency_median_ci": [
+    106.0,
+    117.0
+   ],
+   "per_person": [
+    {
+     "sid": "003",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9233333333333333,
+      "med": 110.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01049308726534754,
+     "detected": 82,
+     "n": 100
+    },
+    {
+     "sid": "001",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9233333333333333,
+      "med": 110.5
+     },
+     "alarms": 4,
+     "reach": 4,
+     "reach_night": 0,
+     "years": 0.017370909436834094,
+     "detected": 88,
+     "n": 100
+    },
+    {
+     "sid": "015",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9233333333333333,
+      "med": 110.5
+     },
+     "alarms": 1,
+     "reach": 1,
+     "reach_night": 1,
+     "years": 0.008622463216641299,
+     "detected": 67,
+     "n": 100
+    },
+    {
+     "sid": "014",
+     "fold": 0,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.3,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 38.849369533900884,
+      "sens": 0.9233333333333333,
+      "med": 110.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01383970700152207,
+     "detected": 97,
+     "n": 100
+    },
+    {
+     "sid": "012",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8566666666666667,
+      "med": 113.0
+     },
+     "alarms": 1,
+     "reach": 1,
+     "reach_night": 1,
+     "years": 0.016335965246067986,
+     "detected": 94,
+     "n": 100
+    },
+    {
+     "sid": "005",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8566666666666667,
+      "med": 113.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.0205525431253171,
+     "detected": 95,
+     "n": 100
+    },
+    {
+     "sid": "013",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8566666666666667,
+      "med": 113.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.019611491628614915,
+     "detected": 83,
+     "n": 100
+    },
+    {
+     "sid": "009",
+     "fold": 1,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 1.0,
+      "D": 60,
+      "tmargin": 3.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 43.86691990020192,
+      "sens": 0.8566666666666667,
+      "med": 113.0
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.01737994672754947,
+     "detected": 93,
+     "n": 100
+    },
+    {
+     "sid": "004",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013430809233891425,
+     "detected": 72,
+     "n": 100
+    },
+    {
+     "sid": "008",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018594019533231865,
+     "detected": 93,
+     "n": 100
+    },
+    {
+     "sid": "007",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017930048198883816,
+     "detected": 87,
+     "n": 100
+    },
+    {
+     "sid": "002",
+     "fold": 2,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 42.31859213118549,
+      "sens": 0.805,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017252631912734653,
+     "detected": 95,
+     "n": 100
+    },
+    {
+     "sid": "011",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.018570839675291727,
+     "detected": 86,
+     "n": 100
+    },
+    {
+     "sid": "006",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.013334252917300862,
+     "detected": 62,
+     "n": 100
+    },
+    {
+     "sid": "010",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.017972919837645866,
+     "detected": 96,
+     "n": 100
+    },
+    {
+     "sid": "016",
+     "fold": 3,
+     "cfg": {
+      "tp": 0.35,
+      "ta": 0.2,
+      "tm": 0.5,
+      "D": 60,
+      "tmargin": 1.0,
+      "sys": "P2"
+     },
+     "train": {
+      "rate": 41.79430854711899,
+      "sens": 0.8233333333333334,
+      "med": 111.5
+     },
+     "alarms": 0,
+     "reach": 0,
+     "reach_night": 0,
+     "years": 0.014958079654997462,
+     "detected": 81,
+     "n": 100
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "a": {
+   "default": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "k0.05": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "k0.2": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "k0.4": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "resid_motion": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "temp_fall": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "eda_decay": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "leaky_drift": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "all_adverse": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   }
+  },
+  "b": {
+   "default": {
+    "sensitivity": 0.0075,
+    "latency_median": 217.0
+   },
+   "k0.05": {
+    "sensitivity": 0.0125,
+    "latency_median": 206.0
+   },
+   "k0.2": {
+    "sensitivity": 0.01,
+    "latency_median": 144.0
+   },
+   "k0.4": {
+    "sensitivity": 0.006875,
+    "latency_median": 187.0
+   },
+   "resid_motion": {
+    "sensitivity": 0.000625,
+    "latency_median": 242.0
+   },
+   "temp_fall": {
+    "sensitivity": 0.005625,
+    "latency_median": 232.0
+   },
+   "eda_decay": {
+    "sensitivity": 0.01,
+    "latency_median": 204.5
+   },
+   "leaky_drift": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "all_adverse": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   }
+  },
+  "c": {
+   "default": {
+    "sensitivity": 0.003125,
+    "latency_median": 247.0
+   },
+   "k0.05": {
+    "sensitivity": 0.013125,
+    "latency_median": 181.0
+   },
+   "k0.2": {
+    "sensitivity": 0.008125,
+    "latency_median": 168.0
+   },
+   "k0.4": {
+    "sensitivity": 0.005625,
+    "latency_median": 176.0
+   },
+   "resid_motion": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "temp_fall": {
+    "sensitivity": 0.004375,
+    "latency_median": 154.0
+   },
+   "eda_decay": {
+    "sensitivity": 0.0075,
+    "latency_median": 215.5
+   },
+   "leaky_drift": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "all_adverse": {
+    "sensitivity": 0.000625,
+    "latency_median": 195.0
+   }
+  },
+  "P1W": {
+   "default": {
+    "sensitivity": 0.016875,
+    "latency_median": 170.0
+   },
+   "k0.05": {
+    "sensitivity": 0.024375,
+    "latency_median": 167.0
+   },
+   "k0.2": {
+    "sensitivity": 0.0075,
+    "latency_median": 171.5
+   },
+   "k0.4": {
+    "sensitivity": 0.0025,
+    "latency_median": 177.0
+   },
+   "resid_motion": {
+    "sensitivity": 0.003125,
+    "latency_median": 139.0
+   },
+   "temp_fall": {
+    "sensitivity": 0.0125,
+    "latency_median": 180.5
+   },
+   "eda_decay": {
+    "sensitivity": 0.015625,
+    "latency_median": 204.0
+   },
+   "leaky_drift": {
+    "sensitivity": 0.0,
+    "latency_median": null
+   },
+   "all_adverse": {
+    "sensitivity": 0.00125,
+    "latency_median": 234.5
+   }
+  },
+  "P2W": {
+   "default": {
+    "sensitivity": 0.8475,
+    "latency_median": 113.0
+   },
+   "k0.05": {
+    "sensitivity": 0.8675,
+    "latency_median": 114.0
+   },
+   "k0.2": {
+    "sensitivity": 0.6925,
+    "latency_median": 111.0
+   },
+   "k0.4": {
+    "sensitivity": 0.395,
+    "latency_median": 113.0
+   },
+   "resid_motion": {
+    "sensitivity": 0.086875,
+    "latency_median": 117.0
+   },
+   "temp_fall": {
+    "sensitivity": 0.84,
+    "latency_median": 110.0
+   },
+   "eda_decay": {
+    "sensitivity": 0.790625,
+    "latency_median": 108.0
+   },
+   "leaky_drift": {
+    "sensitivity": 0.010625,
+    "latency_median": 201.0
+   },
+   "all_adverse": {
+    "sensitivity": 0.069375,
+    "latency_median": 104.0
+   }
+  },
+  "P": {
+   "default": {
+    "sensitivity": 0.856875,
+    "latency_median": 112.0
+   },
+   "k0.05": {
+    "sensitivity": 0.886875,
+    "latency_median": 113.0
+   },
+   "k0.2": {
+    "sensitivity": 0.63375,
+    "latency_median": 111.5
+   },
+   "k0.4": {
+    "sensitivity": 0.25375,
+    "latency_median": 117.5
+   },
+   "resid_motion": {
+    "sensitivity": 0.213125,
+    "latency_median": 116.0
+   },
+   "temp_fall": {
+    "sensitivity": 0.85375,
+    "latency_median": 110.0
+   },
+   "eda_decay": {
+    "sensitivity": 0.79625,
+    "latency_median": 107.0
+   },
+   "leaky_drift": {
+    "sensitivity": 0.006875,
+    "latency_median": 203.0
+   },
+   "all_adverse": {
+    "sensitivity": 0.16625,
+    "latency_median": 108.0
+   }
+  }
+ },
+ "cancel_sweep": {
+  "c": {
+   "cancel0.8_night1": 3121.954696463633,
+   "cancel0.8_night5": 6243.909392927266,
+   "cancel0.8_night25": 6243.909392927267,
+   "cancel0.9_night1": 1560.9773482318164,
+   "cancel0.9_night5": 3121.954696463633,
+   "cancel0.9_night25": 5073.176381753404,
+   "cancel0.95_night1": 780.4886741159091,
+   "cancel0.95_night5": 1560.9773482318183,
+   "cancel0.95_night25": 4487.809876166474,
+   "cancel0.983_night1": 265.3661491994091,
+   "cancel0.983_night5": 530.7322983988182,
+   "cancel0.983_night25": 1857.5630443958637,
+   "cancel0.996_night1": 62.43909392927273,
+   "cancel0.996_night5": 124.87818785854546,
+   "cancel0.996_night25": 437.0736575049091
+  },
+  "P1W": {
+   "cancel0.8_night1": 4682.93204469545,
+   "cancel0.8_night5": 7804.886741159083,
+   "cancel0.8_night25": 7804.886741159084,
+   "cancel0.9_night1": 2341.466022347725,
+   "cancel0.9_night5": 3902.4433705795414,
+   "cancel0.9_night25": 5853.665055869313,
+   "cancel0.95_night1": 1170.7330111738638,
+   "cancel0.95_night5": 1951.2216852897727,
+   "cancel0.95_night25": 4878.054213224428,
+   "cancel0.983_night1": 398.04922379911363,
+   "cancel0.983_night5": 663.4153729985227,
+   "cancel0.983_night25": 1990.2461189955682,
+   "cancel0.996_night1": 93.6586408939091,
+   "cancel0.996_night5": 156.0977348231818,
+   "cancel0.996_night25": 468.2932044695455
+  },
+  "P2W": {
+   "cancel0.8_night1": 6243.909392927266,
+   "cancel0.8_night5": 12487.818785854532,
+   "cancel0.8_night25": 12487.818785854533,
+   "cancel0.9_night1": 3121.954696463633,
+   "cancel0.9_night5": 6243.909392927266,
+   "cancel0.9_night25": 10146.352763506808,
+   "cancel0.95_night1": 1560.9773482318183,
+   "cancel0.95_night5": 3121.9546964636365,
+   "cancel0.95_night25": 8975.619752332948,
+   "cancel0.983_night1": 530.7322983988182,
+   "cancel0.983_night5": 1061.4645967976364,
+   "cancel0.983_night25": 3715.1260887917274,
+   "cancel0.996_night1": 124.87818785854546,
+   "cancel0.996_night5": 249.75637571709092,
+   "cancel0.996_night25": 874.1473150098182
+  },
+  "P": {
+   "cancel0.8_night1": 4682.93204469545,
+   "cancel0.8_night5": 10926.841437622716,
+   "cancel0.8_night25": 10926.841437622717,
+   "cancel0.9_night1": 2341.466022347725,
+   "cancel0.9_night5": 5463.420718811358,
+   "cancel0.9_night25": 9365.864089390901,
+   "cancel0.95_night1": 1170.7330111738638,
+   "cancel0.95_night5": 2731.7103594056816,
+   "cancel0.95_night25": 8585.375415274993,
+   "cancel0.983_night1": 398.04922379911363,
+   "cancel0.983_night5": 928.7815221979318,
+   "cancel0.983_night25": 3582.443014192023,
+   "cancel0.996_night1": 93.6586408939091,
+   "cancel0.996_night5": 218.53682875245454,
+   "cancel0.996_night25": 842.9277680451819
+  }
+ },
+ "dropout_sweep": {
+  "c": {
+   "0.0": {
+    "false_911_per_1000_user_years": 62.43909392927267,
+    "alarms_reaching_user": 4,
+    "sensitivity": 0.003125,
+    "latency_median": 247.0
+   },
+   "0.1": {
+    "false_911_per_1000_user_years": 31.219546964636336,
+    "alarms_reaching_user": 2,
+    "sensitivity": 0.000625,
+    "latency_median": 276.0
+   },
+   "0.2": {
+    "false_911_per_1000_user_years": 0.0,
+    "alarms_reaching_user": 0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   },
+   "0.3": {
+    "false_911_per_1000_user_years": 0.0,
+    "alarms_reaching_user": 0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   }
+  },
+  "P": {
+   "0.0": {
+    "false_911_per_1000_user_years": 93.65864089390901,
+    "alarms_reaching_user": 6,
+    "sensitivity": 0.856875,
+    "latency_median": 112.0
+   },
+   "0.1": {
+    "false_911_per_1000_user_years": 62.43909392927267,
+    "alarms_reaching_user": 4,
+    "sensitivity": 0.595,
+    "latency_median": 156.0
+   },
+   "0.2": {
+    "false_911_per_1000_user_years": 15.609773482318168,
+    "alarms_reaching_user": 1,
+    "sensitivity": 0.285625,
+    "latency_median": 181.0
+   },
+   "0.3": {
+    "false_911_per_1000_user_years": 15.609773482318168,
+    "alarms_reaching_user": 1,
+    "sensitivity": 0.085,
+    "latency_median": 190.0
+   }
+  }
+ },
+ "calibration_sweep": {
+  "6": {
+   "false_911_per_1000_user_years": 35.48632431542106,
+   "alarms_reaching_user": 2,
+   "sensitivity": 0.62,
+   "skipped": [
+    "009",
+    "004"
+   ]
+  },
+  "12": {
+   "false_911_per_1000_user_years": 32.94636382429494,
+   "alarms_reaching_user": 2,
+   "sensitivity": 0.7833333333333333,
+   "skipped": [
+    "004"
+   ]
+  },
+  "24": {
+   "false_911_per_1000_user_years": 93.65864089390901,
+   "alarms_reaching_user": 6,
+   "sensitivity": 0.856875,
+   "skipped": []
+  }
+ }
+}
